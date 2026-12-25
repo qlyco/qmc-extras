@@ -1,9 +1,17 @@
 {
-  "description": "Replaces the command line with a file manager",
+  "description": "Replaces the command line with a gui shell",
   "files": [
     "manifest.json",
     "icons.bmp",
     "items.lua",
     "main.lua"
+  ],
+  "needs": [
+    "qlycoworks.com/qmc-tools/edit",
+    "qlycoworks.com/qmc-tools/map",
+    "qlycoworks.com/qmc-tools/paint",
+    "qlycoworks.com/qmc-tools/sound",
+    "qlycoworks.com/qmc-tools/tracker",
+    "qlycoworks.com/qmc-tools/view"
   ]
 }

@@ -1,5 +1,5 @@
 {
   "packages": {
-    "shell": "Replaces the command line with a file manager"
+    "shell": "Replaces the command line with a gui shell"
   }
 }
