@@ -1,0 +1,9 @@
+{
+  "description": "Replaces the command line with a file manager",
+  "files": [
+    "manifest.json",
+    "icons.bmp",
+    "items.lua",
+    "main.lua"
+  ]
+}
