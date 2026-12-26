@@ -7,11 +7,13 @@
     "main.lua"
   ],
   "needs": [
+    "qlycoworks.com/qmc-libs/libui",
     "qlycoworks.com/qmc-tools/edit",
+    "qlycoworks.com/qmc-tools/imgview",
     "qlycoworks.com/qmc-tools/map",
+    "qlycoworks.com/qmc-tools/meshview",
     "qlycoworks.com/qmc-tools/paint",
     "qlycoworks.com/qmc-tools/sound",
-    "qlycoworks.com/qmc-tools/tracker",
-    "qlycoworks.com/qmc-tools/view"
+    "qlycoworks.com/qmc-tools/tracker"
   ]
 }

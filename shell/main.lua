@@ -1,4 +1,4 @@
-local ui = include("ui")
+local ui = include("libui")
 local items = include("items.lua")
 
 local AUTORUN = "/home/autorun.lua"
@@ -37,7 +37,7 @@ local BAR_COLOR = 1
 local LIGHT_COLOR = 2
 local TEXT_COLOR = 3
 
-local icons = loadsprites(appdir() .. "/icons.bmp", ICON_SIZE, ICON_SIZE, 32)
+local icons = loadspr(appdir() .. "/icons.bmp", ICON_SIZE, ICON_SIZE, 32)
 
 local is_showing_programs = false
 local file_to_open = nil
@@ -307,7 +307,7 @@ local function draw_item(item, x, y)
     hint = item.name
   end
 
-  sprscale(icons, item.icon, x + width // 2, y + 24, 2)
+  drawspr(icons, item.icon, x + width // 2 - 16, y + 8, 0, 2)
   ui.label(shorten(item.name, LONGEST_NAME), x, y + LABEL_TOP, width, 16)
 
   if can_click and ui.clicked(x, y, width, height) then

@@ -5,11 +5,11 @@ local items = {}
 
 items.icons = {
   folder = 0, program = 1, file = 2, bmp = 3, wav = 4, qsong = 4, qmap = 5,
-  terminal = 6, power = 7, back = 8,
+  terminal = 6, power = 7, back = 8, obj = 9,
 }
 
-local TOOLS = { bmp = "view", wav = "sound", qsong = "tracker", qmap = "map" }
-local TOOLS_FOR_NEW = { bmp = "paint" }
+local TOOLS = { bmp = "imgview", obj = "meshview", wav = "sound", qsong = "tracker", qmap = "map" }
+local TOOLS_FOR_NEW = { bmp = "paint", obj = "edit" }
 
 local function find_ending(name)
   return (name:match("%.(%w+)$") or ""):lower()
