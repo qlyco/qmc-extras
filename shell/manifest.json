@@ -1,5 +1,5 @@
 {
-  "description": "Replaces the command line with a gui shell",
+  "description": "A GUI shell",
   "files": [
     "manifest.json",
     "icons.bmp",
