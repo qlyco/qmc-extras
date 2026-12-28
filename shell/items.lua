@@ -4,11 +4,11 @@ local FALLBACK_TOOL = "edit"
 local items = {}
 
 items.icons = {
-  folder = 0, program = 1, file = 2, bmp = 3, wav = 4, qsong = 4, qmap = 5,
+  folder = 0, program = 1, file = 2, bmp = 3, wav = 4, mod = 4, qmap = 5,
   terminal = 6, power = 7, back = 8, obj = 9,
 }
 
-local TOOLS = { bmp = "imgview", obj = "meshview", wav = "sndplay", qsong = "tracker", qmap = "map" }
+local TOOLS = { bmp = "imgview", obj = "meshview", wav = "sndplay", mod = "tracker", qmap = "map" }
 local TOOLS_FOR_NEW = { bmp = "paint", obj = "edit", wav = "sampler" }
 
 local function find_ending(name)
