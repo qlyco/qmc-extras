@@ -2,7 +2,7 @@
   "description": "A GUI shell",
   "files": [
     "manifest.json",
-    "icons.bmp",
+    "icons.png",
     "items.lua",
     "main.lua"
   ],
@@ -10,7 +10,7 @@
     "qlycoworks.com/qmc-libs/libui",
     "qlycoworks.com/qmc-tools/edit",
     "qlycoworks.com/qmc-tools/imgview",
-    "qlycoworks.com/qmc-tools/map",
+    "qlycoworks.com/qmc-tools/map2d",
     "qlycoworks.com/qmc-tools/meshview",
     "qlycoworks.com/qmc-tools/paint",
     "qlycoworks.com/qmc-tools/sampler",

@@ -36,7 +36,7 @@ local BAR_COLOR = 1
 local LIGHT_COLOR = 2
 local TEXT_COLOR = 3
 
-local icons = loadspr(appdir() .. "/icons.bmp", ICON_SIZE, ICON_SIZE, 32)
+local icons = loadspr(appdir() .. "/icons.png", ICON_SIZE, ICON_SIZE, 32)
 
 local is_showing_programs = false
 local file_to_open = nil
